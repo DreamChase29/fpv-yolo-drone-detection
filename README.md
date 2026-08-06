@@ -1,6 +1,6 @@
 # Real-Time FPV / Drone Video Object Detection with YOLO + OpenCV
 
-A practical portfolio-ready computer vision project for **real-time FPV/drone video object detection** using Ultralytics YOLO, OpenCV, and deployment notes for NVIDIA Jetson devices.
+A practical computer vision project for **real-time FPV/drone video object detection** using Ultralytics YOLO, OpenCV, and deployment notes for NVIDIA Jetson devices.
 
 This repository demonstrates:
 
