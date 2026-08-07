@@ -1,4 +1,4 @@
-# Codex Prompt for Building / Extending This Repository
+# Extending This Repository
 
 Use this prompt in Codex or your coding agent.
 
